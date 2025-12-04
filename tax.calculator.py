@@ -39,4 +39,5 @@ print("-------------------------------------------")
 print(f"Taxable income           :₹{income:,.2f}")
 print(f"Basic Income Tax         :₹{basic_tax:,.2f}")
 print(f"Health and Education Cess:₹{cess_amount:,.2f}")
+
 print(f"Total Tax Payable        : ₹{total_payable:,.2f}")
